@@ -15,6 +15,7 @@
 | **FinPilot** | Personal finance with ML forecasting, anomaly detection and NL→SQL | Spring Boot · Python ML · React | [Live ↗](https://finpilot-chi-cyan.vercel.app) | [Code](https://github.com/Adityakumarjha087/finpilot) |
 | **VisionGuard** | Real-time video analytics — detections, safety rules, incidents | Go · TimescaleDB · Next.js | [Live ↗](https://visionguard-zeta.vercel.app) | [Code](https://github.com/Adityakumarjha087/visionguard) |
 | **LearnForge** | AI learning platform — course generation, quizzes, tutor, code exercises | Fastify · Prisma · Next.js | [Live ↗](https://learnforge-two.vercel.app) | [Code](https://github.com/Adityakumarjha087/learnforge) |
+| **PayNova** | UPI-style payments platform — pay/collect/QR, 3 simulated banks with net-banking, double-entry ledger, demo gateway | FastAPI · Postgres · Next.js | [Live ↗](https://paynova-upi.vercel.app) | [Code](https://github.com/Adityakumarjha087/paynova) |
 
 > Hosted on free tiers (Vercel + Render + Neon). Backends sleep when idle, so the first load can take about a minute. Demo logins are listed in each repo's README.
 
