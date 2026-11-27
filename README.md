@@ -2,6 +2,22 @@
 🔭 I’m currently working on:<br>     - An AI-powered public grievance redressal system called "Jan-Samvaad 2.0" using the MERN stack (Next.js, Node.js, Express.js, MongoDB) with AI features like sentiment analysis and feedback loop.<br><br>🤝 I’m looking to collaborate on:<br>     - Open-source projects, hackathons, or startups related to full-stack web development, AI, or social impact technology.<br><br>🧠 I’m looking for help with:<br>     - Advanced AI model integration and deployment techniques.<br>     - Improving the scalability of cloud-hosted web apps.<br><br>🌱 I’m currently learning:<br>     - Next.js advanced features (SSR, ISR, API routes).<br>     - Docker for container orchestration.<br>     - Spring Boot for backend development in Java.<br><br>💬 Ask me about:<br>     - MERN Stack, Java Backend (JDBC, Servlets, Spring Boot), REST APIs, Git & GitHub, React/Next.js.<br><br>⚡ Fun fact:<br>     - I once built a working app prototype overnight during a hackathon — and still managed to get 6 hours of sleep!<br>
 
 
+# 🚀 Featured Projects — Live Demos
+
+| Project | What it does | Stack | Demo | Source |
+|---|---|---|---|---|
+| **DocuMind** | RAG document chat — hybrid search, cited streaming answers, evals | FastAPI · pgvector · Next.js | [Live ↗](https://documind-liart-pi.vercel.app) | [Code](https://github.com/Adityakumarjha087/documind) |
+| **CodeSentinel** | AI pull-request reviewer with findings, diff viewer and PR chat | Fastify · tree-sitter · Next.js | [Live ↗](https://codesentinel-sigma.vercel.app) | [Code](https://github.com/Adityakumarjha087/codesentinel) |
+| **NexusAgent** | Multi-agent research assistant with plan approval and live agent graph | LangGraph · FastAPI · Next.js | [Live ↗](https://nexusagent-sepia.vercel.app) | [Code](https://github.com/Adityakumarjha087/nexusagent) |
+| **MediScan** | Medical report OCR with lab-result extraction, insights and trends | Django · Tesseract · React | [Live ↗](https://mediscan-five-steel.vercel.app) | [Code](https://github.com/Adityakumarjha087/mediscan) |
+| **ShopSense** | E-commerce store with recommendations, search and an AI shopping assistant | Express · Prisma · Next.js | [Live ↗](https://shopsense-blue.vercel.app) | [Code](https://github.com/Adityakumarjha087/shopsense) |
+| **MeetMind** | Meeting transcription, summaries, action items and Q&A | FastAPI · Socket.IO · Next.js | [Live ↗](https://meetmind-henna.vercel.app) | [Code](https://github.com/Adityakumarjha087/meetmind) |
+| **FinPilot** | Personal finance with ML forecasting, anomaly detection and NL→SQL | Spring Boot · Python ML · React | [Live ↗](https://finpilot-chi-cyan.vercel.app) | [Code](https://github.com/Adityakumarjha087/finpilot) |
+| **VisionGuard** | Real-time video analytics — detections, safety rules, incidents | Go · TimescaleDB · Next.js | [Live ↗](https://visionguard-zeta.vercel.app) | [Code](https://github.com/Adityakumarjha087/visionguard) |
+| **LearnForge** | AI learning platform — course generation, quizzes, tutor, code exercises | Fastify · Prisma · Next.js | [Live ↗](https://learnforge-two.vercel.app) | [Code](https://github.com/Adityakumarjha087/learnforge) |
+
+> Hosted on free tiers (Vercel + Render + Neon). Backends sleep when idle, so the first load can take about a minute. Demo logins are listed in each repo's README.
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a_dii_76) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adityajha12) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adityakumarjha104@gmail.com) 
 
