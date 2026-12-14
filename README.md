@@ -1,44 +1,85 @@
-# 💫 About Me:
-🔭 What I do:<br> - AI Engineer at **Ethara AI**, post-training state-of-the-art LLMs with supervised fine-tuning (SFT) and reinforcement learning (RL).<br> - Design RL environments and evaluation harnesses for LangGraph agents, and build RAG pipelines.<br><br>🧠 What I build:<br> - LLM fine-tuning and RL (QLoRA SFT + GRPO), RAG with evaluation (RAGAS, recall@k, MRR), multi-agent systems (LangGraph, MCP) and ML models (PyTorch, scikit-learn).<br> - Full-stack AI products end to end with Python, FastAPI, Next.js, TypeScript, PostgreSQL + pgvector and Docker.<br><br>🤝 Open to:<br> - AI/ML Engineer roles and collaborations on LLMs, agents and RAG.<br><br>💬 Ask me about:<br> - LLM post-training (SFT/RL), RAG and evaluation, AI agents, FastAPI and Next.js.<br><br>⚡ Fun fact:<br> - I once built a working app prototype overnight during a hackathon — and still managed to get 6 hours of sleep!<br>
+<h1 align="center">Hi, I'm Aditya Kumar Jha 👋</h1>
+<h3 align="center">AI Engineer · LLM Post-Training (SFT + RL) · RAG & Evaluation · AI Agents · Full-Stack AI Products</h3>
 
-
-# 🚀 Featured Projects
-
-| Project | What it does | Stack | Demo | Source |
-|---|---|---|---|---|
-| **SQLForge** | Text-to-SQL LLM fine-tuning: QLoRA SFT, then GRPO reinforcement learning with execution-based rewards (Qwen2.5-Coder-1.5B on Spider) | PyTorch · Hugging Face · FastAPI | — | [Code](https://github.com/Adityakumarjha087/SqlForgeLLM) |
-| **RAGSys** | Hybrid RAG over SEBI circulars: BM25 + dense retrieval, cross-encoder reranking, citation validation, abstention and an eval harness | FastAPI · Qdrant · RAGAS | — | [Code](https://github.com/Adityakumarjha087/Production-Grade-RAG-System-with-an-Evaluation-Pipeline-using-Vibe-Coding) |
-| **SentinelAI** | AI SOC analyst: PyTorch autoencoder anomaly detection (0.947 ROC-AUC), MITRE ATT&CK RAG and guardrails | PyTorch · ChromaDB · FastAPI | — | [Code](https://github.com/Adityakumarjha087/sentinelai) |
-| **DocuMind** | RAG document chat — hybrid search, cited streaming answers, evals | FastAPI · pgvector · Next.js | [Live ↗](https://documind-liart-pi.vercel.app) | [Code](https://github.com/Adityakumarjha087/documind) |
-| **CodeSentinel** | AI pull-request reviewer with findings, diff viewer and PR chat | Fastify · tree-sitter · Next.js | [Live ↗](https://codesentinel-sigma.vercel.app) | [Code](https://github.com/Adityakumarjha087/codesentinel) |
-| **NexusAgent** | Multi-agent research assistant with plan approval and live agent graph | LangGraph · FastAPI · Next.js | [Live ↗](https://nexusagent-sepia.vercel.app) | [Code](https://github.com/Adityakumarjha087/nexusagent) |
-| **MediScan** | Medical report OCR with lab-result extraction, insights and trends | Django · Tesseract · React | [Live ↗](https://mediscan-five-steel.vercel.app) | [Code](https://github.com/Adityakumarjha087/mediscan) |
-| **ShopSense** | E-commerce store with recommendations, search and an AI shopping assistant | Express · Prisma · Next.js | [Live ↗](https://shopsense-blue.vercel.app) | [Code](https://github.com/Adityakumarjha087/shopsense) |
-| **MeetMind** | Meeting transcription, summaries, action items and Q&A | FastAPI · Socket.IO · Next.js | [Live ↗](https://meetmind-henna.vercel.app) | [Code](https://github.com/Adityakumarjha087/meetmind) |
-| **FinPilot** | Personal finance with ML forecasting, anomaly detection and NL→SQL | Spring Boot · Python ML · React | [Live ↗](https://finpilot-chi-cyan.vercel.app) | [Code](https://github.com/Adityakumarjha087/finpilot) |
-| **VisionGuard** | Real-time video analytics — detections, safety rules, incidents | Go · TimescaleDB · Next.js | [Live ↗](https://visionguard-zeta.vercel.app) | [Code](https://github.com/Adityakumarjha087/visionguard) |
-| **LearnForge** | AI learning platform — course generation, quizzes, tutor, code exercises | Fastify · Prisma · Next.js | [Live ↗](https://learnforge-two.vercel.app) | [Code](https://github.com/Adityakumarjha087/learnforge) |
-| **PayNova** | UPI-style payments platform — pay/collect/QR, 3 simulated banks with net-banking, double-entry ledger, demo gateway | FastAPI · Postgres · Next.js | [Live ↗](https://paynova-upi.vercel.app) | [Code](https://github.com/Adityakumarjha087/paynova) |
-
-> Hosted on free tiers (Vercel + Render + Neon). Backends sleep when idle, so the first load can take about a minute. Demo logins are listed in each repo's README.
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/a_dii_76) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adityajha12) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:9aadityakumar12@gmail.com) 
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Jinja](https://img.shields.io/badge/jinja-white.svg?style=for-the-badge&logo=jinja&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Adityakumarjha087&theme=radical&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Adityakumarjha087&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Adityakumarjha087&theme=radical&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Adityakumarjha087&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Adityakumarjha087&limit=5&theme=radical&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://linkedin.com/in/adityajha12"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:9aadityakumar12@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open_to-AI%2FML_Engineer_roles-2ea44f?style=for-the-badge" alt="Open to AI/ML Engineer roles"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Adityakumarjha087&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🧑‍💻 About Me
+
+- 🏢 **AI Engineer at Ethara AI**: I post-train state-of-the-art LLMs with supervised fine-tuning (SFT) and reinforcement learning (RL).
+- 🧪 I design **RL environments and evaluation harnesses** for LangGraph agents, and I build **RAG pipelines**.
+- 🛠️ I ship AI products end to end, from model to UI: **Python, FastAPI, PyTorch, Next.js, TypeScript, PostgreSQL + pgvector, Docker**.
+- 🤝 Open to **AI/ML Engineer roles** and collaborations on LLMs, agents and RAG.
+- 💬 Ask me about: LLM post-training, RAG evaluation, multi-agent systems, FastAPI + Next.js.
+
+---
+
+## 🧠 Featured AI / LLM Projects
+
+| Project | What it does | Highlights | Stack |
+|---|---|---|---|
+| **[SQLForge](https://github.com/Adityakumarjha087/SqlForgeLLM)** | Fine-tunes an LLM to turn plain-English questions into SQL | QLoRA SFT, then **GRPO reinforcement learning with execution-based rewards** on Qwen2.5-Coder-1.5B, scored by execution accuracy on Spider | PyTorch · Hugging Face · FastAPI |
+| **[RAGSys](https://github.com/Adityakumarjha087/Production-Grade-RAG-System-with-an-Evaluation-Pipeline-using-Vibe-Coding)** | Production-grade RAG over SEBI regulatory circulars | Hybrid BM25 + dense retrieval with cross-encoder reranking (**recall@5 = 1.0**), citation validation, abstention, RAGAS eval harness | FastAPI · Qdrant · RAGAS |
+| **[SentinelAI](https://github.com/Adityakumarjha087/sentinelai)** | AI security-operations analyst | PyTorch autoencoder anomaly detection (**0.947 ROC-AUC**), MITRE ATT&CK RAG, guardrails | PyTorch · ChromaDB · FastAPI |
+| **[NexusAgent](https://github.com/Adityakumarjha087/nexusagent)** · [Live ↗](https://nexusagent-sepia.vercel.app) | Multi-agent research assistant | LangGraph agents with human plan approval and a live agent graph | LangGraph · FastAPI · Next.js |
+| **[DocuMind](https://github.com/Adityakumarjha087/documind)** · [Live ↗](https://documind-liart-pi.vercel.app) | Chat with your documents | Hybrid search, cited streaming answers, built-in evals | FastAPI · pgvector · Next.js |
+| **[CodeSentinel](https://github.com/Adityakumarjha087/codesentinel)** · [Live ↗](https://codesentinel-sigma.vercel.app) | AI pull-request reviewer | Code parsing with tree-sitter, review findings, diff viewer, chat about the PR | Fastify · tree-sitter · Next.js |
+
+## 🚀 Full-Stack AI Products (all live)
+
+| Project | What it does | Stack | Links |
+|---|---|---|---|
+| **PayNova** | UPI-style payments: pay/collect/QR, 3 simulated banks, double-entry ledger, demo gateway | FastAPI · Postgres · Next.js | [Live ↗](https://paynova-upi.vercel.app) · [Code](https://github.com/Adityakumarjha087/paynova) |
+| **FinPilot** | Personal finance with ML forecasting, anomaly detection and natural-language → SQL | Spring Boot · Python ML · React | [Live ↗](https://finpilot-chi-cyan.vercel.app) · [Code](https://github.com/Adityakumarjha087/finpilot) |
+| **VisionGuard** | Real-time video analytics: detections, safety rules, incidents | Go · TimescaleDB · Next.js | [Live ↗](https://visionguard-zeta.vercel.app) · [Code](https://github.com/Adityakumarjha087/visionguard) |
+| **MeetMind** | Meeting transcription, summaries, action items and Q&A | FastAPI · Socket.IO · Next.js | [Live ↗](https://meetmind-henna.vercel.app) · [Code](https://github.com/Adityakumarjha087/meetmind) |
+| **MediScan** | Medical-report OCR with lab-result extraction and trends | Django · Tesseract · React | [Live ↗](https://mediscan-five-steel.vercel.app) · [Code](https://github.com/Adityakumarjha087/mediscan) |
+| **LearnForge** | AI learning platform: course generation, quizzes, tutor, code exercises | Fastify · Prisma · Next.js | [Live ↗](https://learnforge-two.vercel.app) · [Code](https://github.com/Adityakumarjha087/learnforge) |
+| **ShopSense** | E-commerce with recommendations, search and an AI shopping assistant | Express · Prisma · Next.js | [Live ↗](https://shopsense-blue.vercel.app) · [Code](https://github.com/Adityakumarjha087/shopsense) |
+
+> ⏳ Demos run on free tiers (Vercel + Render + Neon). Backends sleep when idle, so the first load can take about a minute. Demo logins are in each repo's README.
+
+---
+
+## 🛠️ Tech Stack
+
+**AI / ML**<br/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain%20%2F%20LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Backend**<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+
+**Frontend**<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data & DevOps**<br/>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+<p align="center"><i>Building AI that's measured, not just demoed. Every project here ships with evals, tests or a live demo.</i></p>
